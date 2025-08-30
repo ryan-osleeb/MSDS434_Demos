@@ -1,6 +1,6 @@
-## Demo Videos (MSDS434)
+## MSDS434: Cloud Computing Demo Videos and Reflection Paper
 
-Demo recordings stored with Git LFS:
+Demo recordings:
 
 - [MSDS434 Discussion 2 AWS](MSDS/Cloud%20Computing/demo_videos/MSDS434%20Discussion%202%20AWS_default.mp4)
 - [MSDS434 AWS SageMaker](MSDS/Cloud%20Computing/demo_videos/MSDS434_AWS_SageMaker_default.mp4)
